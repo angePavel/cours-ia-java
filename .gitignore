@@ -1,0 +1,13 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.class
+*.log
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.env
+*.env
+.DS_Store
+Thumbs.db
